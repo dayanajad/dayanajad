@@ -1,11 +1,12 @@
 # Hi there 👋 I'm Dayana
 
-### Software Engineering Student at 42 KL
+### Aspiring Cloud Engineer | AWS Certified | Software Engineering Student at 42 KL
 
 I'm a career switcher from education into tech — currently studying software engineering at **42 Kuala Lumpur** and working towards a career in cloud engineering. I build things in C, break things in Linux, and learn something new every day.
 
 - 🌱 Currently working on: **42 KL Core Program** (C, Unix, Systems)
-- ☁️ Working towards: **AWS Solutions Architect Associate**
+- ☁️ Certified: **AWS Certified Solutions Architect – Associate (SAA-C03)**
+- 🏗️ Built: a modular **Terraform** project for a highly available WordPress site on AWS
 - 📜 Certified: **Microsoft Power BI Data Analyst Professional Certificate**
 - 🤝 Recent: **HackLab 2025** — AmBank Group x 42 Malaysia Hackathon
 - 📍 Based in Malaysia
@@ -14,6 +15,8 @@ I'm a career switcher from education into tech — currently studying software e
 
 ### 🛠️ Languages & Tools
 
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
@@ -23,6 +26,14 @@ I'm a career switcher from education into tech — currently studying software e
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+
+---
+
+### ☁️ Cloud Projects
+
+| Project | Description | Status |
+|---------|-------------|--------|
+| **Highly available WordPress on AWS** | Modular Terraform: CloudFront, ALB, Auto Scaling, Multi-AZ RDS, least-privilege IAM across 2 Availability Zones | ✅ Plan-validated · repo coming soon |
 
 ---
 
@@ -41,10 +52,10 @@ I'm a career switcher from education into tech — currently studying software e
 | **[CPP Modules 00–04](https://github.com/dayanajad/CPP_00-04.git)** | Object-oriented programming in C++ | ✅ Completed |
 | **[Cub3D](https://github.com/dayanajad/cub3d.git)** | 3D raycasting engine or ray tracer | ✅ Completed |
 | **[NetPractice](https://github.com/dayanajad/netpractice.git)** | Networking & IP addressing exercises | ✅ Completed |
-| **CPP Modules 05–09** | Advanced C++ — templates, containers, iterators | 📋 Up Next |
 | **Inception** | Docker-based system administration with containers | 📋 Up Next |
 | **ft_irc / Webserv** | IRC server or HTTP web server from scratch | 📋 Up Next |
 | **ft_transcendence** | Full-stack web application — final project | 📋 Up Next |
+| **CPP Modules 05–09** | Advanced C++ — templates, containers, iterators | 📋 Later |
 
 ---
 
@@ -52,10 +63,9 @@ I'm a career switcher from education into tech — currently studying software e
 
 | Topic | Status |
 |-------|--------|
-| AWS Solutions Architect Associate | 📖 In Progress |
 | Bash Scripting (Advanced) | 📖 In Progress |
 | Docker Fundamentals | 📋 Up Next |
-| Terraform Basics | 📋 Up Next |
+| Terraform — remote state & CI/CD | 📋 Up Next |
 | Python for Automation | 📋 Up Next |
 
 ---
