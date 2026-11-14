@@ -70,12 +70,6 @@ I'm a career switcher from education into tech — currently studying software e
 
 ---
 
-### 📊 GitHub Stats
-
-![Dayana's GitHub stats](https://streak-stats.demolab.com?user=dayanajad&theme=tokyonight&hide_border=true)
-
----
-
 ### 📫 Let's Connect
 
 [![Email](https://img.shields.io/badge/Email-dayanajad97@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:dayanajad97@gmail.com)
