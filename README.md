@@ -1,8 +1,8 @@
 # Hi there 👋 I'm Dayana
 
-### Aspiring Cloud Engineer | AWS Certified | Software Engineering Student at 42 KL
+### IT Support & Cloud (Entry-Level) | AWS Certified Solutions Architect – Associate | 42 KL
 
-I'm a career switcher from education into tech — currently studying software engineering at **42 Kuala Lumpur** and working towards a career in cloud engineering. I build things in C, break things in Linux, and learn something new every day.
+I'm a former teacher moving into tech, looking for an entry-level role in **IT support / service desk, application support, system administration or cloud**. When I joined **42 Kuala Lumpur**, I set up a dual boot on my laptop with no prior knowledge and worked through the problems until it ran. Open to relocating and shift work, available from January 2027.
 
 - 🌱 Currently working on: **42 KL Core Program** (C, Unix, Systems)
 - ☁️ Certified: **AWS Certified Solutions Architect – Associate (SAA-C03)**
@@ -50,7 +50,7 @@ I'm a career switcher from education into tech — currently studying software e
 | **[get_next_line](https://github.com/dayanajad/get_next_line)** | File reading utility with dynamic memory management | ✅ Completed |
 | **[Libft](https://github.com/dayanajad/libft)** | Custom C standard library | ✅ Completed |
 | **[CPP Modules 00–04](https://github.com/dayanajad/CPP_00-04.git)** | Object-oriented programming in C++ | ✅ Completed |
-| **[Cub3D](https://github.com/dayanajad/cub3d.git)** | 3D raycasting engine or ray tracer | ✅ Completed |
+| **[Cub3D](https://github.com/dayanajad/cub3d.git)** | 3D raycasting engine | ✅ Completed |
 | **[NetPractice](https://github.com/dayanajad/netpractice.git)** | Networking & IP addressing exercises | ✅ Completed |
 | **Inception** | Docker-based system administration with containers | 📋 Up Next |
 | **ft_irc / Webserv** | IRC server or HTTP web server from scratch | 📋 Up Next |
@@ -64,7 +64,7 @@ I'm a career switcher from education into tech — currently studying software e
 | Topic | Status |
 |-------|--------|
 | Bash Scripting (Advanced) | 📖 In Progress |
-| Docker Fundamentals | 📋 Up Next |
+| Docker & Docker Compose (hands-on workshop) | 📖 In Progress |
 | Terraform — remote state & CI/CD | 📋 Up Next |
 | Python for Automation | 📋 Up Next |
 
